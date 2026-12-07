@@ -53,7 +53,7 @@ End-to-end demonstration of containerizing a Node.js application, provisioning a
 
 | HPA | Cleanup / Destroy |
 |-----|-------------------|
-| ![HPA](screenshots/hpa.png) | ![Destroy](screenshots/terraform-destroy-complete.png) |
+| ![HPA](screenshots/hpa.png) | ![Destroy](screenshots/terraform-destroy-complete.png) | 
 
 ## Outcome
 
