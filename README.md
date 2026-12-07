@@ -133,6 +133,21 @@ In this project, I:
 
 This project demonstrates serverless container deployment on AWS using ECS Fargate, Infrastructure as Code with Terraform, load balancing, auto-scaling, and CI/CD with Jenkins.
 
+## [EKS + Jenkins CI/CD + GitOps](tech-challenge-2-eks-jenkins-gitops)
+
+In this project, I:
+
+- Containerized a Node.js application with Docker and pushed images to Amazon ECR
+- Provisioned an EKS cluster (Kubernetes 1.32) and VPC using Terraform
+- Deployed the application with Kubernetes Deployment, Service, Horizontal Pod Autoscaler, and ALB Ingress
+- Installed and configured the AWS Load Balancer Controller
+- Built a declarative Jenkins pipeline that builds, pushes to ECR, and deploys to EKS
+- Implemented a GitOps workflow with GitHub Actions and Argo CD
+- Verified external access through an Application Load Balancer
+- Destroyed all resources with Terraform to eliminate ongoing costs
+
+This project demonstrates Infrastructure as Code, Kubernetes orchestration, dual CI/CD pipelines (Jenkins + GitOps), load balancing, and cost-aware cloud engineering on AWS.
+
 ## Current Learning
 
 I am continuing to develop hands-on experience with:
@@ -152,6 +167,11 @@ I am continuing to develop hands-on experience with:
 - AWS ECS Fargate auto-scaling with target tracking (CPU)
 - Jenkins CI/CD pipelines running in Docker
 - Path-based routing and target groups on an Application Load Balancer
+- GitOps with Argo CD
+- Horizontal Pod Autoscaler (HPA) on EKS
+- AWS Load Balancer Controller with ALB Ingress
+- Dual CI/CD pipelines (Jenkins + GitHub Actions / Argo CD)
+- Cost-conscious infrastructure teardown and dependency cleanup
 
 ## Portfolio Goal
 
