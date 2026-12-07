@@ -51,9 +51,6 @@ End-to-end demonstration of containerizing a Node.js application, provisioning a
 |-------------|---------------|------------------|
 | ![EKS](screenshots/eks-cluster.png) | ![ALB](screenshots/ingress-alb.png) | ![Jenkins](screenshots/jenkins-pipeline.png) |
 
-### HPA
-![HPA](screenshots/hpa.png)
-
 ### Cleanup / Destroy
 ![Destroy](screenshots/terraform-destroy-complete.png)
 
