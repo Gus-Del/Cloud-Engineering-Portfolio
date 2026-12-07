@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: tech-challenge-2
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: tech-challenge-2
+  template:
+    metadata:
+      labels:
+        app: tech-challenge-2
+    spec:
+      containers:
+      - name: app
+        image: nginx:alpine   # replaced with ECR image in pipeline
+        ports:
+        - containerPort: 80
+        resources:
+          requests:
+            cpu: 100m
+            memory: 128Mi
+          limits:
+            cpu: 200m
+            memory: 256Mi

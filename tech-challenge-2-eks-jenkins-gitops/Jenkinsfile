@@ -1,0 +1,29 @@
+pipeline {
+    agent any
+    stages {
+        stage('Build Docker Image') {
+            steps {
+                script {
+                    sh 'aws sts get-caller-identity'
+                    sh 'docker build -t tech-challenge-2 .'
+                }
+            }
+        }
+        stage('Push to ECR') {
+            steps {
+                script {
+                    sh 'aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 206632868270.dkr.ecr.us-east-1.amazonaws.com'
+                    sh 'docker tag tech-challenge-2:latest 206632868270.dkr.ecr.us-east-1.amazonaws.com/tech-challenge-2:latest'
+                    sh 'docker push 206632868270.dkr.ecr.us-east-1.amazonaws.com/tech-challenge-2:latest'
+                }
+            }
+        }
+        stage('Deploy to EKS') {
+            steps {
+                script {
+                    sh 'kubectl apply -f k8s/'
+                }
+            }
+        }
+    }
+}
