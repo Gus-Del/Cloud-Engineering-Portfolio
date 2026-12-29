@@ -183,6 +183,8 @@ I am continuing to develop hands-on experience with:
 - AWS Load Balancer Controller with ALB Ingress
 - Dual CI/CD pipelines (Jenkins + GitHub Actions / Argo CD)
 - Cost-conscious infrastructure teardown and dependency cleanup
+- Amazon Linux 2023 (and Python version compatibility with Ansible)
+- Windows Subsystem for Linux (WSL) for running Ansible alongside PowerShell
 
 ## Portfolio Goal
 
