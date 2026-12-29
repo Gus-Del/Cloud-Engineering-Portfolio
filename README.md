@@ -154,7 +154,7 @@ In this project, I:
 
 - Provisioned an EC2 instance, S3 bucket, IAM role, and security group with Terraform
 - Configured the instance with Ansible to install Nginx and deploy a “Hello, World!” page
-- Resolved real issues including Python version compatibility (switched to Amazon Linux 2023) and SSH key placement across Windows and WSL
+- Resolved issues including Python version compatibility (switched to Amazon Linux 2023) and SSH key placement across Windows and WSL
 - Documented the full setup and verified the live web page
 
 This project demonstrates end-to-end Infrastructure as Code, configuration management, and practical troubleshooting on AWS.
