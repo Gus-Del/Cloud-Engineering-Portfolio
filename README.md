@@ -148,6 +148,17 @@ In this project, I:
 
 This project demonstrates Infrastructure as Code, Kubernetes orchestration, dual CI/CD pipelines (Jenkins + GitOps), load balancing, and cost-aware cloud engineering on AWS.
 
+## [Terraform + Ansible on AWS](tech-challenge-3-portfolio)
+
+In this project, I:
+
+- Provisioned an EC2 instance, S3 bucket, IAM role, and security group with Terraform
+- Configured the instance with Ansible to install Nginx and deploy a “Hello, World!” page
+- Resolved real issues including Python version compatibility (switched to Amazon Linux 2023) and SSH key placement across Windows and WSL
+- Documented the full setup and verified the live web page
+
+This project demonstrates end-to-end Infrastructure as Code, configuration management, and practical troubleshooting on AWS.
+
 ## Current Learning
 
 I am continuing to develop hands-on experience with:
